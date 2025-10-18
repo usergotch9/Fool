@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>tonto</title>
+  <style>
+    /* White background, black text, big and responsive */
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: #ffffff; /* white */
+      color: #000000;      /* black */
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .center {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .word {
+      /* big, scalable size: grows with viewport but clamps to sensible limits */
+      font-size: clamp(48px, 20vw, 320px);
+      font-weight: 700;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="center">
+    <div class="word">tonto</div>
+  </div>
+</body>
+</html>
